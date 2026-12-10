@@ -1,0 +1,26 @@
+CASES RURALS - APP PROPIA (només tu edites, els amics només veuen)
+
+PREPARACIÓ (una sola vegada, uns 10 minuts, amb wifi)
+
+1. Compte de GitHub: crea'n un a github.com (gratuït).
+2. Crea un repositori nou, públic, de nom "cases-rurals".
+3. Puja-hi tots els fitxers d'aquesta carpeta (Add file > Upload files > arrossega'ls > Commit).
+4. Settings > Pages > Source: "Deploy from a branch", branca main, carpeta /(root) > Save.
+   Al cap d'1-2 minuts l'app és a:  https://EL-TEU-USUARI.github.io/cases-rurals/
+5. Token d'editor: GitHub > Settings > Developer settings > Fine-grained tokens > Generate.
+   Repository access: només "cases-rurals". Permissions > Contents: Read and write. Copia'l.
+6. Obre l'adreça de l'app al mòbil, toca "Editor" (a baix) i enganxa el token.
+   Només aquest dispositiu podrà editar.
+7. Passa-hi les teves dades reals: a l'app antiga (la d'abans) toca "Còpia de seguretat" > Copia.
+   A l'app nova (mode editor) toca "Còpia" > enganxa el text > Importa.
+8. Instal·la-la: Chrome > tres punts > "Instal·la l'aplicació" (o Safari > Compartir > Afegeix a la pantalla d'inici).
+   Ara sí amb la teva icona.
+
+ELS AMICS
+Passa'ls l'adreça. L'obren, l'instal·len igual, i veuen tot actualitzat sense poder editar res.
+
+AVÍS DE PRIVACITAT
+Un repositori públic és visible per qualsevol que en trobi l'adreça (noms i imports). Si vols que sigui privat, GitHub Pages ho demana en pla de pagament; en aquest cas ho muntem amb una altra opció.
+
+EDITABLE PER A TOTHOM EN EL FUTUR
+Tota la càrrega i desat de dades passa per un sol lloc (RM a index.html). Es pot canviar per una base de dades amb comptes (p. ex. Supabase) sense tocar la resta de l'app.
